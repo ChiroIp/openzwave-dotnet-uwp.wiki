@@ -5,7 +5,9 @@ For more full examples, check out the sample apps.
 
 Compiling from scratch? See Compiling-OpenZWave
 
-* ### ## # Getting Started[Getting Started](Getting Started)
+Getting Started
+***
+[Getting Started](Getting Started)
 The API reference can be found here: (https://openzwave.github.io/openzwave-dotnet-uwp/doc/)
 
 Installing
